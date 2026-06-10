@@ -1,0 +1,343 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Trebuchet MS',sans-serif;
+}
+
+body{
+    color:#5A4634;
+    animation:fadeIn 1s;
+}
+
+header{
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    color:#ff6fa7;
+    margin-bottom:15px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#5A4634;
+    background:white;
+    padding:10px 20px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#ffd6e7;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:3rem;
+    color:#ff6fa7;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+.main-cake{
+    width:300px;
+    margin-top:30px;
+    animation:float 4s infinite ease-in-out;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#ff9ec4;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:contain;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Trebuchet MS',sans-serif;
+}
+
+body{
+    background-image:url("background.jpg");
+    background-size:cover;
+    background-attachment:fixed;
+    color:#5A4634;
+    animation:fadeIn 1s;
+}
+
+/* 页面淡入 */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    color:#ff6fa7;
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+/* 导航栏 */
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#5A4634;
+    background:white;
+    padding:10px 20px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#ffd6e7;
+    transform:translateY(-3px);
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    color:#ff6fa7;
+    font-size:3rem;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+/* 主蛋糕 */
+.main-cake{
+    width:320px;
+    margin-top:20px;
+    animation:float 4s ease-in-out infinite;
+}
+
+/* 漂浮 */
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+}
+
+/* 按钮 */
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#ff9ec4;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 15px pink;
+}
+
+/* Gallery */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:contain;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* 草莓掉落 */
+
+.strawberry{
+    position:fixed;
+    top:-50px;
+    left:10%;
+    font-size:30px;
+    animation:fall 8s linear infinite;
+    pointer-events:none;
+}
+
+.s2{
+    left:50%;
+    animation-delay:2s;
+}
+
+.s3{
+    left:85%;
+    animation-delay:4s;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-50px);
+    }
+
+    to{
+        transform:translateY(110vh);
+    }
+}#bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:-2;
+
+    opacity:0.35;
+}
+.overlay{
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(255,192,203,0.20);
+
+    z-index:-1;
+}
+nav a{
+
+    background:rgba(255,255,255,0.75);
+
+    backdrop-filter:blur(10px);
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+    transition:0.3s;
+}
+.card{
+
+    background:rgba(255,255,255,0.75);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    transition:0.3s;
+}
+.hero h2{
+
+    color:#ff6fa7;
+
+    text-shadow:
+    0 0 10px white,
+    0 0 20px white;
+}
